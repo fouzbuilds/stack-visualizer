@@ -4,20 +4,17 @@ A GUI stack visualizer made with Python (Tkinter) for my Data Structures lab (CS
 
 ![Stack Visualizer](screenshot.png)
 
-## Quick Start
+## Quick Start (Windows)
+
+1. Install Python 3 from [python.org](https://www.python.org/downloads/) — on the first setup screen, tick **Add Python to PATH** and finish the install. Tkinter comes built in with Python on Windows, so nothing else needs to be installed.
+2. Download this project: click the green **Code** button above, then **Download ZIP**, and extract the folder.
+3. Open the extracted folder, click the address bar in File Explorer, type `cmd` and press Enter. In the Command Prompt that opens, run:
 
 ```
 python "Stack Visualizer.py"
 ```
 
-That's it — one command. No extra libraries are needed, only Python 3 with Tkinter.
-
-Note for Linux users: Tkinter is a separate package on some distros.
-
-- Arch: `sudo pacman -S tk`
-- Ubuntu / Debian: `sudo apt install python3-tk`
-
-On Windows and macOS it comes with the normal Python installer.
+The visualizer window opens — that's all. (Double-clicking `Stack Visualizer.py` also works.)
 
 ## Features
 
